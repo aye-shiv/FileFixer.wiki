@@ -1,3 +1,3 @@
 # Design Pattern
-# SOLID
+# SOLID Design Principles
 # System Infrastructure

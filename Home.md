@@ -1,1 +1,1 @@
-Welcome to the FileFixer wiki!
+Welcome to the FileFixer wiki, use the links below to navigate through relevant project information!

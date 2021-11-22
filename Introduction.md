@@ -1,1 +1,3 @@
-# Temp
+# Team Members
+# Project Scope
+## Purpose

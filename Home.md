@@ -1,2 +1,2 @@
 Welcome to the FileFixer wiki, use the links below to navigate through relevant project information!
-![](https://i.imgur.com/H7XPlCm.png "FileFixer Logo")
+![](https://i.imgur.com/H7XPlCm.png "FileFixer Logo") [Introduction](https://github.com/aye-shiv/FileFixer/wiki/Introduction)

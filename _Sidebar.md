@@ -2,9 +2,9 @@
 <summary>Introduction</summary>
 <h3>Team Members</h3>
 <p>
-[Team Members](https://github.com/aye-shiv/FileFixer/wiki/Introduction#team-members)
-[Project Scope](https://github.com/aye-shiv/FileFixer/wiki/Introduction#project-scope)
-[Purpose](https://github.com/aye-shiv/FileFixer/wiki/Introduction#purpose)
+<a href="https://github.com/aye-shiv/FileFixer/wiki/Introduction#team-members">Team Members</a>
+<a href="https://github.com/aye-shiv/FileFixer/wiki/Introduction#project-scope">Project Scope</a>
+<a href="https://github.com/aye-shiv/FileFixer/wiki/Introduction#purpose">Purpose</a>
 </p>
 ## Analysis
 ## Design

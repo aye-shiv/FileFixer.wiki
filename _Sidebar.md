@@ -1,5 +1,6 @@
 <details>
-<summary>## Introduction</summary>
+<summary>
+## Introduction</summary>
 <p>
 [Team Members](https://github.com/aye-shiv/FileFixer/wiki/Introduction#team-members)
 [Project Scope](https://github.com/aye-shiv/FileFixer/wiki/Introduction#project-scope)

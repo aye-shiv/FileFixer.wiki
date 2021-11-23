@@ -10,7 +10,7 @@
 [Target Students](https://github.com/aye-shiv/FileFixer/wiki/Analysis#target-students)
 ## Design
 [Design Pattern](https://github.com/aye-shiv/FileFixer/wiki/Design#design-pattern)
-[SOLID Design Principles](https://github.com/aye-shiv/FileFixer/wiki/Design#solid-design-principles)](https://github.com/aye-shiv/FileFixer/wiki/Design#design-pattern)
+[SOLID Design Principles](https://github.com/aye-shiv/FileFixer/wiki/Design#solid-design-principles)
 [System Infrastructure](https://github.com/aye-shiv/FileFixer/wiki/Design#system-infrastructure)
 ## Implementation
 [Guide](https://github.com/aye-shiv/FileFixer/wiki/Implementation#beginner-guide)

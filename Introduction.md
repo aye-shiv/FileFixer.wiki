@@ -1,10 +1,10 @@
 # Team Members
 ### Group TrivTech:
-* Shivam Persad - 816016854  
-**Roles**: Group Leader, DevOps, Project Manger, Testing, Development.
-* Brandon Noray - 816018360  
-**Roles**: Group Leader, DevOps, Project Manger, Testing, Development.
-* Keon Khelawan - 816017389  
-**Roles**: Testing, Development.
+* **Shivam Persad** - 816016854  
+**Roles**: Group Leader, DevOps, Project Manger, Test Designer, Developer.
+* **Brandon Noray** - 816018360  
+**Roles**: Lead Developer, Tester.
+* **Keon Khelawan** - 816017389  
+**Roles**: Tester, Developer, Requirement Engineer.
 # Project Scope
 ## Purpose

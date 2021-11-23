@@ -3,7 +3,6 @@
 ## Introduction
 * [Team Members](https://github.com/aye-shiv/FileFixer/wiki/Introduction#team-members)
 * [Project Scope](https://github.com/aye-shiv/FileFixer/wiki/Introduction#project-scope)
-* [Purpose](https://github.com/aye-shiv/FileFixer/wiki/Introduction#purpose)
 ## Analysis
 * [Major Requirements](https://github.com/aye-shiv/FileFixer/wiki/Analysis#major-requirements)
 * [Use Cases](https://github.com/aye-shiv/FileFixer/wiki/Analysis#use-cases)

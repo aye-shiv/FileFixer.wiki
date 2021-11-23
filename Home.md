@@ -1,6 +1,7 @@
 # FileFixer Wiki 
 ## Home
 ## Introduction
+[Purpose](https://github.com/aye-shiv/FileFixer/wiki/Introduction#purpose)
 ## Analysis
 ## Design
 ## Implementation

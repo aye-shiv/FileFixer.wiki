@@ -1,5 +1,5 @@
 # FileFixer Wiki 
-![](blob:https://imgur.com/164567a5-6b2e-491b-b70b-03b6064bbb9e)
+![](https://i.imgur.com/z1izS9N.png)
 ## Introduction
 * [Team Members](https://github.com/aye-shiv/FileFixer/wiki/Introduction#team-members)
 * [Project Scope](https://github.com/aye-shiv/FileFixer/wiki/Introduction#project-scope)

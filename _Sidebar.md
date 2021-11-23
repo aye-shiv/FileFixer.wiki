@@ -5,7 +5,6 @@
 <ul>
 <li><a href="https://github.com/aye-shiv/FileFixer/wiki/Introduction#team-members">Team Members</a></li>
 <li><a href="https://github.com/aye-shiv/FileFixer/wiki/Introduction#project-scope">Project Scope</a></li>
-<li><a href="https://github.com/aye-shiv/FileFixer/wiki/Introduction#purpose">Purpose</a></li>
 </ul>
 </details>
 <details>

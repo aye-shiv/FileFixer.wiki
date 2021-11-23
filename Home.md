@@ -1,5 +1,5 @@
 # FileFixer Wiki 
-## Home
+![](https://i.imgur.com/vguwnvw.png)
 ## Introduction
 * [Team Members](https://github.com/aye-shiv/FileFixer/wiki/Introduction#team-members)
 * [Project Scope](https://github.com/aye-shiv/FileFixer/wiki/Introduction#project-scope)
@@ -18,4 +18,3 @@
 ## Testing and Evaluation
 * [Test Cases and Suites](https://github.com/aye-shiv/FileFixer/wiki/Testing-and-Evaluation#test-cases-and-suites)
 * [Demo Video](https://github.com/aye-shiv/FileFixer/wiki/Testing-and-Evaluation#demo-video)
-![](https://i.imgur.com/9mWbbnY.png")

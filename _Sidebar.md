@@ -1,4 +1,4 @@
-![](https://i.imgur.com/vguwnvw.png)
+[![Image](https://i.imgur.com/vguwnvw.png)](https://github.com/aye-shiv/FileFixer/wiki "Description")
 <details>
 <summary>Introduction</summary>
 <h3>Introduction</h3>

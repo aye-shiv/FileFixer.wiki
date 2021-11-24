@@ -11,18 +11,18 @@
 | Use Case Number | 1 |
 | ------------- | ------------- |
 | Use Case Name | Teacher ensures all files match naming convention  |
-| Description | A Math teacher from the FST faculty gives out an assignment without specifying what naming convention the submitted files should follow, after the due date she checks the received files only to find that many of the files have different names and would not be accepted by myElearning's file feedback assessment system. Realizing this would be a problem she feeds all the received files together with a CSV of collated student information to receive a  |
+| Description | A Math teacher from the FST faculty gives out an assignment without specifying what naming convention the submitted files should follow, after the due date she checks the received files only to find that many of the files have different names and would not be accepted by myElearning's file feedback assessment system. Realizing this would be a problem she feeds all the received files together with a CSV of collated student information to receive a reformatted folder of reformatted files which now adhere to naming conventions. |
 * Use Case 2:
 
 | Use Case Number | 2 |
 | ------------- | ------------- |
 | Use Case Name | Teacher views all missing submissions  |
-| Description | A Teacher is ready to mark assignments and would like to see which students have not produced a submission so they can be notified. She runs the program to see all students on record who have not submitted a file.  |
+| Description | A Teacher is ready to mark assignments and would like to see which students have not produced a submission so they can be notified. She runs the program to see a list of all students on record who have not submitted a file.  |
 * Use Case 3:
 
 | Use Case Number | 3 |
 | ------------- | ------------- |
-| Use Case Name | FileFixer finds the files to rename|
+| Use Case Name | FileFixer finds the files to rename |
 | Description | FileFixer file manager opens the specified folder in order to view all files that are to be formatted |
 ## Target Users
 ### Teachers:

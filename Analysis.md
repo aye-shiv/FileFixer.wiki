@@ -1,10 +1,10 @@
 # Needfindings
 ## Major Requirements
-* Reading in CSV files:
-* Reading in PDF files:
-* Rename files:
-* Reallocate files:
-* Display missing submissions:
+* Read in CSV files
+* Read in PDF files
+* Rename files
+* Reallocate files
+* Display missing submissions
 ## Use Cases
 * Use Case 1:
 * Use Case 2:

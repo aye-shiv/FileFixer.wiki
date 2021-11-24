@@ -15,6 +15,8 @@ The Single Responsibility Principle states that your class isn’t allowed to ha
 * **Open/Closed Principle**:
 The Open/Closed Principle follows one terminology “Software entities (classes, modules, functions, etc.) should be open for extension, but closed for 
 modification.” – Robert C. Martin As mentioned above our system follows the Strategy Design pattern which naturally conformances to this principle where the interface is closed for modification while allowing for new implementation to extend the functionality. 
-* **Liskov Substitution Principle**
+* **Liskov Substitution Principle**:
 The Liskov Substitution Principle states that an overridden method of a subclass/interface needs to accept the same input parameter values as the method of the superclass. This is the case with our “EntryHandler” interface as both the “EntryID”and “EntryFullName” classes implement this interface. Since classes that implement an interface must provide its own implementation for each methods within that interface, the both concrete classes would have to use the exact methods, and input parameters of those methods
 # System Infrastructure
+### UML CLASS DIAGRAM
+![](https://i.imgur.com/tCt0D8y.png)

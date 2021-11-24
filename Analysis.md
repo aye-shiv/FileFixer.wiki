@@ -22,8 +22,8 @@
 
 | Use Case Number | 3 |
 | ------------- | ------------- |
-| Use Case Name | Content Cell  |
-| Description | Content Cell  |
+| Use Case Name | FileFixer finds the files to rename|
+| Description | FileFixer file manager opens the specified folder in order to view all files that are to be formatted |
 ## Target Users
 ### Teachers:
 In the current climate which we have become accustomed to, teachers have become overloaded as curriculums have developed digital approaches. As such teachers must have a method of managing all files associated with their work; This is particularly important in regard to files received from students for grading. As such our system acts as an automatic manager for student submission files.

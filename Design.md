@@ -1,5 +1,5 @@
 # Design Pattern
-For the making of this application the development team had to conform to 2 design patterns, namely Command & Strategy. Both design patterns complement each other very well in that Command requires a class which invokes a command and Strategy makes classes flexible to deal with each and any command.
+For the making of this application the development team had to conform to 2 design patterns, namely Command & Strategy. Both design patterns complement each other very well in that Command requires a class which invokes a command and Strategy makes classes flexible to deal with each and any command. The benefits are more than just that however, we were also able to leave room for scalability as command extensions can be added without altering code and due to the polymorphism in interfaces our strategies are easily switchable making our code clean and not complex.
 ### Command Design Pattern:  
 The command design pattern is an object behavioral pattern that allows the requester of a particular action to be decoupled from the object that performs the action. 
 ![](https://i.imgur.com/BPa6xNw.png)  
